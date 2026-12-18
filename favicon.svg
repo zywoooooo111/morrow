@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Morrow</title>
+  <rect x="88" y="88" width="848" height="848" rx="194" fill="#000"/>
+  <path transform="translate(88 88) scale(8.48)" d="M18 79 18 23 33 23 50 56 67 23 82 23 82 79 69 79 69 44 54 72 46 72 31 44 31 79Z" fill="#fff"/>
+</svg>
