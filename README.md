@@ -2,7 +2,7 @@
 
 Mac 版 A 股看盘与策略回测应用。支持 macOS 13 或更高版本，Apple 芯片和 Intel Mac 共用一个安装包。
 
-[访问官网](https://zywoooooo111.github.io/morrow/) · [下载 Morrow 1.13.2](https://github.com/zywoooooo111/morrow/releases/download/v1.13.2/Morrow-1.13.2-universal.dmg) · [版本说明](https://github.com/zywoooooo111/morrow/releases/tag/v1.13.2)
+[访问官网](https://zywoooooo111.github.io/morrow/) · Mac 安装包正在上传。
 
 ![Morrow 看盘界面](images/market.png)
 
